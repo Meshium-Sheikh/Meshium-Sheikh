@@ -6,7 +6,7 @@ A couple of data analysis projects I made using Python and its libraries like Pa
 
 Also a project I am very proud of ; what started as a random API automation project turned into a NASA desktop wallpaper project (it changes your wallpaper to the pic NASA APOD took on that day few years ago).
 
-Right now I am a BSCS first semester student at Bahria University Karachi and very invested in C++ right now.
+Right now I am working on my CP (computer programming) project : I am building a literacy intervention management system whose goal is to test students and flag the most at-risk students.
 
 To contact me 
 
