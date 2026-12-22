@@ -1,21 +1,21 @@
 ## Hi there 👋
-I am a first semester BSCS student at Bahria University Karachi.
+A first year BSCS student at Bahria University Karachi.
 
-What I have made:
+Current tech stack: 
+C++, Python, Pandas, Seaborn, Matplotlib.
 
-A couple of data analysis projects I made using Python and its libraries like Pandas, Matplotlib, and Seaborn.
+Last project I made:
 
-Also a project I am very proud of ; what started as a random API automation project turned into a NASA desktop wallpaper project (it changes your wallpaper to the pic NASA APOD took on that day few years ago).
+Literacy Intervention project in C++, which handles files, arrays of struct, student records.
 
-Right now I am working on my CP (computer programming) project : I am building a literacy intervention management system whose goal is to test students and flag the most at-risk students.
+Flags students in need of intervention on the basis of lack of improvement in multiple quiz sessions.
 
-To contact me 
+Intended Users : NGO workers and teachers.
 
-Email me @  meshiumsheikh@gmail.com
-
- Or 
+To reach out to me:
+Email: @meshiumsheikh@gmail.com
  
-Connect with me @ linkedIn https://www.linkedin.com/in/meshium-sh/
+linkedIn: https://www.linkedin.com/in/meshium-sh/
 
 
 
