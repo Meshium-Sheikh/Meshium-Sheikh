@@ -1,5 +1,5 @@
 ## Hi there 👋
-A first year BSCS student at Bahria University Karachi.
+A first-year BSc CS student at Bahria University Karachi.
 
 Current tech stack: 
 C++, Python, Pandas, Seaborn, Matplotlib.
@@ -10,7 +10,7 @@ Literacy Intervention project in C++, which handles files, arrays of struct, stu
 
 Flags students in need of intervention on the basis of lack of improvement in multiple quiz sessions.
 
-Intended Users : NGO workers and teachers.
+Intended Users: NGO workers and teachers.
 
 To reach out to me:
 Email: @meshiumsheikh@gmail.com
