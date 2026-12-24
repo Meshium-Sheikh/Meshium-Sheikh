@@ -10,6 +10,10 @@ Literacy Intervention project in C++, which handles files, arrays of struct, stu
 
 Flags students in need of intervention on the basis of lack of improvement in multiple quiz sessions.
 
+Intended Use: Help struggling students early so they can get the help they need early.
+
+Built for low-resource areas.
+
 Intended Users: NGO workers and teachers.
 
 To reach out to me:
